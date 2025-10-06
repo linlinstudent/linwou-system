@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <title>linwou导览</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <meta charset="UTF-8">
+  <style>
+    .a {
+      color:gray;
+      font-size:40px;
+    }
+    body {
+      background:linear-gradient(to right,#FBF5D0,#F0E4C7);
+    }
+    .buttonone {
+      background-color:yellow;
+      color:black;
+      border-color:gray;
+      padding:10px 25px;
+      border-radius:10px;
+      font-size:20px;
+      cursor:pointer;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    .container {
+      margin-top: 20px;
+    }
+    .sidenav li>a:hover {
+      background-color: rgba(0,0,0,0.05);
+    }
+    .sidenav li>a>i {
+      color: rgba(0,0,0,0.7);
+    }
+    @media (max-width: 600px) {
+      .card-content p {
+        font-size: 16px !important;
+      }
+      .card-title {
+        font-size: 18px !important;
+      }
+      h1 {
+        font-size: 40px !important;
+      }
+      .a {
+       font-size: 24px !important;
+      }
+    }
+    .card {
+      min-height: 300px; display: flex;
+      flex-direction: column;
+      border-radius: 10px;
+    }
+    .card-content {
+      flex-grow: 1; 
+    }
+    .card-content img.circle {
+      width: 50px;
+      height: 50px;
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+    .waves-effect {
+       border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- 标题栏 -->
+  <div class="navbar-fixed">
+    <nav class="green">
+      <div class="nav-wrapper">
+        <a href="#" class="brand-logo">
+          <i class="material-icons">computer</i>linwou
+        </a>
+        <a href="#" data-target="slide-out" class="sidenav-trigger waves-effect" style="border-radius: 100px;">
+          <i class="material-icons">menu</i>
+        </a>
+      </div>
+    </nav>
+  </div>
+  <!-- 抽屉式导航栏 -->
+  <ul id="slide-out" class="sidenav" style="border-radius: 20px;">
+    <li>
+      <div class="user-view">
+      <div class="background green">
+      </div>
+      <p style="color:white; font-size:20px">Made by <span style="color:blue">linlinstudent</span></p>
+      <a href="https://shequ.codemao.cn/user/327178588">
+      <img class="circle" src="https://creation.bcmcdn.com/490/YW5kXzEwMDFfMzI3MTc4NTg4XzBfMTc1NTMzMjQ1MjcxN18yMktteXVsdg==.jpg" alt="我的头像">
+      </a>
+      <a href="https://shequ.codemao.cn/user/327178588"><span class="white-text name" style="font-size:20px">linlinstudent</span></a>
+      <a href="#email"><span class="white-text email" style="font-size:25px">欢迎来到我的网页</span></a>
+      </div>
+    </li>
+  <li><div class="divider"></div></li>
+  <li><a href="#top" class="waves-effect"><i class="material-icons">home</i>返回顶部</a></li>
+  <li><a href="#features" class="waves-effect"><i class="material-icons">star</i>特色介绍</a></li>
+  <li><a href="#experience" class="waves-effect"><i class="material-icons">play_arrow</i>体验方式</a></li>
+  <li><a href="#about-linwou" class="waves-effect"><i class="material-icons">info</i>关于linwou</a></li>
+  <li><a href="#about-author" class="waves-effect"><i class="material-icons">person</i>关于作者</a></li>
+  <li><div class="divider"></div></li>
+   <li><a href="https://shequ.codemao.cn/mobile/work?workid=277441844&type=18" class="waves-effect"><i class="material-icons">computer</i>使用linwou</a></li>
+  <li><a href="https://shequ.codemao.cn/work_shop/22669" class="waves-effect"><i class="material-icons">group</i>加入工作室</a></li>
+  <li><a href="https://shequ.codemao.cn/user/327178588" class="waves-effect"><i class="material-icons">account_circle</i>作者主页</a></li>
+  </ul>
+  <!-- 网页内容 -->
+  <div class="container">
+    <h1 id="top" style="color: #4CAF50;text-align: center; font-size:60px;">linwou导览</h1>
+    <h2 class="a">欢迎来到<span style="color:#4CAF50;">linwou</span>！这是一个基于<span style="color:blue;">kitten N</span>的电脑系统！希望你能够爱上它！</h2>
+    <div class="row"> 
+      <div class="col s12 m6 l3">
+        <div id="features" class="card yellow lighten-5">
+          <div class="card-content">
+            <span class="card-title">
+              <i class="material-icons left">star</i>特色介绍
+            </span>
+            <p style="font-size:30px">具有可移动的多窗口，各种基础软件，一些好看的特效……任你探索！</p>
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m6 l3">
+        <div id="experience" class="card yellow lighten-5">
+          <div class="card-content">
+            <span class="card-title">
+              <i class="material-icons left">play_arrow</i>体验方式
+            </span>
+            <p style="font-size:30px;">编程猫直达链接： <a class="btn waves-effect waves-light yellow lighten-1" href="https://shequ.codemao.cn/mobile/work?workid=277441844&type=18">
+            <i class="material-icons left">star</i>
+              点击打开
+            </a><span style="color:gray; font-size:20px">（如果无法打开请检查浏览器的java权限,安卓的html查看器是无法打开的)</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m6 l3">
+        <div class="card yellow lighten-5">
+          <div class="card-content">
+            <span class="card-title">            
+              <i id="about-linwou" class="material-icons left">info</i>关于linwou
+            </span>
+            <p style="font-size:30px;">linwou从2023年便启动项目，至今已经2周年，第一代linwou从linwou1~linwou4，由于Nemo自由性差，在linwou5时复制到新版kn，可惜代码混乱，在linwou6时便开启了代码重写计划，也就是第二代linwou。新版大幅度改善UI和体验（虽然一些图标是AI帮忙的）。我的理想是将其变得更加自由化，究竟能不能实现呢……</p>
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m6 l3">
+        <div class="card yellow lighten-5">
+          <div class="card-content">
+            <span class="card-title">            
+              <i id="about-author" class="material-icons left">person</i>关于作者
+            </span>
+            <p style="font-size:20px;color:gray"><img class="circle" src="https://creation.bcmcdn.com/490/YW5kXzEwMDFfMzI3MTc4NTg4XzBfMTc1NTMzMjQ1MjcxN18yMktteXVsdg==.jpg"  alt="我的头像">linlinstudent</p>
+            <p style="font-size:30px">对于自己没有什么好介绍的，但是，<span style="color: red; font-size:45px;">欢迎加入无名编社！！</span></p>
+          </div>
+          <div class="card-action" style="border-radius:10px;">
+            <a href="https://shequ.codemao.cn/work_shop/22669" class="btn waves-effect waves-light yellow">加入工作室</a>
+            <a href="https://shequ.codemao.cn/user/327178588" class="btn waves-effect waves-light yellow">作者主页</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;color:gray;">-The end-</p>
+  <p style="text-align:center;color:gray;">-linlinstudent制作-</p>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var elems = document.querySelectorAll('.sidenav');
+      var instances = M.Sidenav.init(elems);
+    });
+  </script>
+</body>
+</html>
